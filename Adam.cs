@@ -2,9 +2,13 @@ using System;
 
 public static class AdamDialogue
 {
-    public static int AdamListen(int input)
+    public static string AdamListen(string input)
     {
-        Console.WriteLine("i hear you");
-        return 1;
+        return input.Trim().ToLowerInvariant() switch
+        {
+            "hello" => "Hello",
+            "bye" => "Bye",
+            _ => "Please enter Hello or Bye."
+        };
     }
 }
