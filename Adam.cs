@@ -6,8 +6,8 @@ public static class AdamDialogue
     {
         return input.Trim().ToLowerInvariant() switch
         {
-            "hello" => "Hello",
-            "bye" => "Bye",
+            "hello" => "fuck you cs2 ban loser",
+            "bye" => "fuck you cs2 ban loser",
             _ => "Please enter Hello or Bye."
         };
     }
