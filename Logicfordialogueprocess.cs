@@ -6,14 +6,16 @@ class Logic
 {
     static void Main()
     {
-        Console.WriteLine("What does Adam say?");
+        Console.WriteLine("Write your name:");
+        string name = Console.ReadLine() ?? string.Empty;
+        Console.WriteLine("What does Adam say," + name + "?");
         Console.WriteLine("Enter Hello or Bye:");
         string input = Console.ReadLine() ?? string.Empty;
-        Console.WriteLine(AdamListen(input));
+        Console.WriteLine(AdamListen(input, name));
 
         Console.WriteLine("What does Cash say?");
         Console.WriteLine("Enter Hello or Bye:");
         string input2 = Console.ReadLine() ?? string.Empty;
-        Console.WriteLine(Cash(input2));
+        Console.WriteLine(Cash(input2, name));
     }
 }

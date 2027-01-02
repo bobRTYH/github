@@ -1,13 +1,13 @@
 using System;
-
+using static Logic;
 public static class AdamDialogue
 {
-    public static string AdamListen(string input)
+    public static string AdamListen(string input, string name)
     {
         return input.Trim().ToLowerInvariant() switch
         {
-            "hello" => "fuck you cs2 ban loser",
-            "bye" => "fuck you cs2 ban loser",
+        "hello" => "Hello, " + name + "!",
+            "bye" => "Goodbye, " + name + "!",
             _ => "Please enter Hello or Bye."
         };
     }

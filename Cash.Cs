@@ -4,12 +4,12 @@ using static Logic;
 
 public static class CashMoney
 {
-    public static string Cash(string input2)
+    public static string Cash(string input2, string name)
     {
         return input2.Trim().ToLowerInvariant() switch
         {
-            "hello" => "fuck you cs2 ban loser",
-            "bye" => "fuck you cs2 ban loser",
+            "hello" => "Hello, " + name + "!",
+            "bye" => "Goodbye, " + name + "!",
             _ => "Please enter Hello or Bye."
         };
     }
