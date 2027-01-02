@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\zakva\\OneDrive\\Desktop\\github\\MyProject.csproj": {}
+    "C:\\Users\\zakva\\OneDrive\\Desktop\\Folders and text\\github\\MyProject.csproj": {}
   },
   "projects": {
-    "C:\\Users\\zakva\\OneDrive\\Desktop\\github\\MyProject.csproj": {
+    "C:\\Users\\zakva\\OneDrive\\Desktop\\Folders and text\\github\\MyProject.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\zakva\\OneDrive\\Desktop\\github\\MyProject.csproj",
+        "projectUniqueName": "C:\\Users\\zakva\\OneDrive\\Desktop\\Folders and text\\github\\MyProject.csproj",
         "projectName": "MyProject",
-        "projectPath": "C:\\Users\\zakva\\OneDrive\\Desktop\\github\\MyProject.csproj",
+        "projectPath": "C:\\Users\\zakva\\OneDrive\\Desktop\\Folders and text\\github\\MyProject.csproj",
         "packagesPath": "C:\\Users\\zakva\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\zakva\\OneDrive\\Desktop\\github\\obj\\",
+        "outputPath": "C:\\Users\\zakva\\OneDrive\\Desktop\\Folders and text\\github\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\zakva\\AppData\\Roaming\\NuGet\\NuGet.Config"

@@ -8,8 +8,8 @@ public static class CashMoney
     {
         return input2.Trim().ToLowerInvariant() switch
         {
-            "hello" => "Hello, " + name + "!",
-            "bye" => "Goodbye, " + name + "!",
+            "hello" => "Cash says: Hello, " + name + "!",
+            "bye" => "Cash says: Goodbye, " + name + "!",
             _ => "Please enter Hello or Bye."
         };
     }
